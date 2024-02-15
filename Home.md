@@ -133,6 +133,9 @@ async function haalKaart1op() {
 
 ## Dag 6
 Responsiveness heb ik toegevoegd met media queries zodat de kaarten goed meeschalen op verschillende dimenties. Ik heb een Desktop en Telefoon view gemaakt. Hierbij heb ik de focus gehouden op de kaarten, en dat die ook volledig op het scherm blijven. Ik heb de container per view geschaald zodat ik niks hoef te bereken en veranderen met de bestaande afmetingen. zo heb ik de container in de css geschaald voor mobiel. 
+
+**Mobile view V**
+![](https://github.com/Fayaaz036/WAPS/blob/master/readmeimg/mobil.png)
 ```css
  @media only screen and (min-width:990px) {
 .containter {
