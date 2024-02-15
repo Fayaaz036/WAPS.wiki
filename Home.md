@@ -148,7 +148,7 @@ Responsiveness heb ik toegevoegd met media queries zodat de kaarten goed meescha
 ```
 
 
-## Dag 7 Classes maken voor de cards
+## Dag 7
 Voor de animatie heb ik in eerste instantie een class gemaakt die switcht wanneer je klikt op een article (kaart). Deze styling maak ik in de CSS in een aparte class die de kaart mag overnemen als er mee geinteract word.  
 ```css 
       //afmetingen
@@ -168,8 +168,8 @@ Voor de animatie heb ik in eerste instantie een class gemaakt die switcht wannee
     }
 
 ```
-## Dag 8 Kaarten laten flippen
-Hier maak ik de eventlistner aan op de container die kijkt welke article ik aanklik, en geeft daar de acrieve Flipped class aan.
+## Dag 8
+Hier maak ik de eventlistner aan op de container die kijkt welke article ik aanklik, en geeft daar de acrieve Flipped class aan. zo kan in de kaarten switchen van de voorkant naar de achterkant en weer andersom 
 ```js
 container.addEventListener('click', function(event) {
     const clickedCard = event.target.closest('article')
@@ -186,7 +186,7 @@ container.addEventListener('click', function(event) {
     }
 })
 ```
-## Dag 9 animatie verbeteren 
+## Dag 9 
 Ik heb geprobeerd de animatie voor de kaarten te flippen aan te passen, alleen is het helaas niet helemaal gelukt. ik heb verschillende keyframes aangemaakt met een animatienaam. Helaas werkte het niet toen ik het precies het zelfde probeerde als de andere interactie. Daarom heb ik er voor gekozen om de animatie te laten en verder te gaan met een mijn andere functionaliteiten.
 ```css
     .container article:first-of-type {
@@ -219,7 +219,7 @@ Ik heb geprobeerd de animatie voor de kaarten te flippen aan te passen, alleen i
     }
 ```
 
-## Dag 10 afronden met de portrait block view
+## Dag 10 
 Ook ben ik bezig geweest met de landscape media query. Ik gebruik deze query om de gebruiker aan te sporen om zijn/haar telefoon zijwaards te houden. Zo vind ik de app het mooiste voor mobiel. Wanneer de telefoon verticaal staat word de content main niet weergeven, maar alleen een message dat je je telefoon moet draaien. wanneer je dat doet verdwijnt die message en kan je verder gaan in de app.  ik heb dat gedaan met deze code: 
 
 ```css
@@ -249,7 +249,7 @@ In de HTML ziet het er dan zo uit:
   <h2 class="turnAroundText"></h2>
 </section>
 ```
-##Reflectie 
+## Reflectie 
 Helaas heb ik niet alles kunnen doen wat ik gepland hat, zoals de mooie animaties of de meer gevorderede JS. ik heb hier wel heel veel van geleerd, en tijdens het teamproject ook veel geleerd hoe je dieper de JS in kan duiken. 
 
 ## Bronnen
