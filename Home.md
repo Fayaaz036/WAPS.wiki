@@ -6,14 +6,15 @@ Welcome to the WAPS wiki! Hier zie je mijn ontwerpproces van het kaartspel.
 Ik ga een kaartspel maken waarin ik mijzelf voorstel met speelkaarten.
 
 ## Dag 1
-Maak een SPA (Single Page Application) die past bij jezelf. Schrijf die in Semantisch correcte HTML en CSS. Gebruik daarvoor ook een API.
-
+Ik heb schetsen gemaakt om te kijken hoe ik mijn app wil vormgeven.
+<img src="[/readmeimg/schets1.png](https://github.com/Fayaaz036/WAPS/blob/master/readmeimg/schets1.png)"/>
+[<img src="/readmeimg/schets2.png"/>
+](https://github.com/Fayaaz036/WAPS/blob/master/readmeimg/schets1.png)
+<img src="/readmeimg/schets3.png"/>
 ## Dag 2
 Ik heb verschillende schetsen gemaakt om mijn project vorm te geven.
 
-<img src="readmeimg/schets1.png"/>
-<img src="readmeimg/schets2.png"/>
-<img src="readmeimg/schets3.png"/>
+
 
 
 ## Dag 3
